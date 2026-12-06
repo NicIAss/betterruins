@@ -1,0 +1,14 @@
+[
+  {
+    "file": "betterruins:recipes/grid/schematic-book/efficient-book.json",
+    "op": "add",
+    "path": "/enabled",
+    "value": false,
+    "side": "Server",
+    "dependsOn": [
+      {
+        "modid": "bookbinders"
+      }
+    ]
+  }
+]
