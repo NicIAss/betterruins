@@ -183,7 +183,7 @@
 				},
 				{
 				  "type": "block",
-				  "code": "clayshingleblock-fire",
+				  "code": "clayshingleblock-fire-east",
 				  "quantity": {
 					"avg": 45,
 					"var": 10
@@ -450,7 +450,7 @@
 				},
 				{
 				  "type": "block",
-				  "code": "clayshingleblock-red",
+				  "code": "clayshingleblock-red-east",
 				  "quantity": {
 					"avg": 45,
 					"var": 10
@@ -720,7 +720,7 @@
 				},
 				{
 				  "type": "block",
-				  "code": "clayshingleblock-black",
+				  "code": "clayshingleblock-black-east",
 				  "quantity": {
 					"avg": 45,
 					"var": 10
@@ -729,7 +729,7 @@
 				},
 				{
 				  "type": "block",
-				  "code": "clayshingleblock-brown",
+				  "code": "clayshingleblock-brown-east",
 				  "quantity": {
 					"avg": 45,
 					"var": 10
