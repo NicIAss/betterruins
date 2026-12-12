@@ -3568,6 +3568,21 @@
 			"rockTypeRemapGroup": "standard",
 			"MaxBelowSealevel": 3,
 			"MinSpawnDistance": 2500
+		},
+		{
+			"code": "megastructures-cavecomplex-ogdred-o45",
+			"group": "megastructures",
+			"minGroupDistance": 5000,
+			"chance": 3,
+			"placement": "surface",
+			"schematics": [
+				"overground/megastructures/megastructure-24/*"
+			],
+			"suppressTrees": false,
+			"suppressWaterfalls": true,
+			"offsety": -45,
+			"MaxBelowSealevel": 3,
+			"MinSpawnDistance": 2500
 		}
 	]
 }
