@@ -469,6 +469,7 @@
 	"rocktypeRemapGroups": {
 				"underground": {
 					"game:cobblestone-granite": "game:cobblestone-{rock}",
+					"game:cobblestonefan-*": "game:cobblestonefan-{rock}-*",
 					"game:cobblestoneslab-granite-down-free": "game:cobblestoneslab-{rock}-down-free",
 					"game:cobblestoneslab-granite-up-free": "game:cobblestoneslab-{rock}-up-free",
 					"game:cobblestoneslab-granite-north-free": "game:cobblestoneslab-{rock}-north-free",
@@ -519,7 +520,7 @@
 					"game:polishedrockslab-granite-east-free": "game:polishedrockslab-{rock}-east-free",
 					"game:polishedrockslab-granite-west-free": "game:polishedrockslab-{rock}-west-free",
 					"game:polishedrockold-full-granite": "game:polishedrockold-full-{rock}",
-					"game:polishedrockold-cobbled-granite": "game:polishedrockold-cobbled-{rock}",
+					"game:polishedrockold-tile-granite": "game:polishedrockold-tile-{rock}",
 					"game:drystone-granite": "game:drystone-{rock}",
 					"game:drystonefence-granite-empty-free": "game:drystonefence-{rock}-empty-free",
 					"game:drystonefence-granite-n-free": "game:drystonefence-{rock}-n-free",

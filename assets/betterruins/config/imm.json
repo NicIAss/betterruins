@@ -161,7 +161,7 @@
 							"Asset": "betterruins:worldgen/structures.json",
 							"Paths": [
 								"structures/[0..20]/minGroupDistance",
-								"structures/[129..130]/minGroupDistance"
+								"structures/[129..131]/minGroupDistance"
 							]
 						}
 					]
@@ -177,7 +177,7 @@
 							"Asset": "betterruins:worldgen/structures.json",
 							"Paths": [
 								"structures/[0..20]/MinSpawnDistance",
-								"structures/[129..130]/MinSpawnDistance"
+								"structures/[129..131]/MinSpawnDistance"
 							]
 						}
 					]
@@ -578,6 +578,26 @@
 						{
 							"Asset": "betterruins:worldgen/structures.json",
 							"Path": "structures/[130]/chance",
+							"Expression": "Setting * Current"
+						}
+					]
+				}
+			]
+		},
+		{
+			"ConfigSource": "PatchSettings",
+			"ConfigLabel": "betterruins:megastructure_cavecomplex",
+			"Settings": [
+				{
+					"Type": "Decimal",
+					"Label": "betterruins:universal_spawnchance",
+					"Description": "betterruins:universal_spawnchance_comment",
+					"Code": "CAVECOMPLEX_SPAWN_CHANCE",
+					"Default": 1.0,
+					"Targets": [
+						{
+							"Asset": "betterruins:worldgen/structures.json",
+							"Path": "structures/[131]/chance",
 							"Expression": "Setting * Current"
 						}
 					]

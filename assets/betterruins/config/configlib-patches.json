@@ -135,7 +135,8 @@
         "structures/127/chance": "LARGERUINS_SPAWN_CHANCE * value",
         "structures/128/chance": "WAYSTONES_SPAWN_CHANCE * value",
         "structures/129/chance": "UNDERGROUNDCASTLE_SPAWN_CHANCE * value",
-        "structures/130/chance": "MOUNTAINCASTLE_SPAWN_CHANCE * value"
+        "structures/130/chance": "MOUNTAINCASTLE_SPAWN_CHANCE * value",
+        "structures/131/chance": "CAVECOMPLEX_SPAWN_CHANCE * value"
       },
       "betterruins:worldgen/villages.json": {
         "chanceMultiplier": "BETTERRUINS_VILLAGES_SPAWN_CHANCE * value",
@@ -991,7 +992,9 @@
         "structures/129/MinSpawnDistance": "MEGASTRUCTURES_MIN_SPAWN_DISTANCE",
         "structures/129/minGroupDistance": "MEGASTRUCTURES_MIN_DISTANCE",
         "structures/130/MinSpawnDistance": "MEGASTRUCTURES_MIN_SPAWN_DISTANCE",
-        "structures/130/minGroupDistance": "MEGASTRUCTURES_MIN_DISTANCE"
+        "structures/130/minGroupDistance": "MEGASTRUCTURES_MIN_DISTANCE",
+        "structures/131/MinSpawnDistance": "MEGASTRUCTURES_MIN_SPAWN_DISTANCE",
+        "structures/131/minGroupDistance": "MEGASTRUCTURES_MIN_DISTANCE"
       },
       "betterruins:worldgen/villages.json": {
         "villageTypes/0/minGroupDistance": "VSVILLAGE_MIN_DISTANCE",
@@ -1305,6 +1308,18 @@
         "ingui": "betterruins:universal_spawnchance",
         "default": 1.0,
         "weight": 14.38712,
+        "logarithmic": true,
+        "range": {
+          "min": 0.0,
+          "max": 100.0
+        }
+      },
+      "CAVECOMPLEX_SPAWN_CHANCE": {
+        "name": "24cavecomplex_spawn_chance",
+        "comment": "betterruins:universal_spawnchance_comment",
+        "ingui": "betterruins:universal_spawnchance",
+        "default": 1.0,
+        "weight": 14.38812,
         "logarithmic": true,
         "range": {
           "min": 0.0,
@@ -2057,6 +2072,11 @@
       "link": "https://betterruins.org/structure/mega-mountain-castle",
       "linktext": "betterruins:wiki_link",
       "weight": 14.3871
+    },
+    {
+      "type": "separator",
+      "title": "betterruins:megastructure_cavecomplex",
+      "weight": 14.3881
     }
   ]
 }
