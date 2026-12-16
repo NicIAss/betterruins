@@ -327,49 +327,52 @@
 		},
 		width: 1,
 		height: 3,
-		output: {type: "block", code: "game:supportbeam-tarnishedmetal-{metal}", quantity: 16}
+		"recipeGroup": 333,
+		output: {type: "block", code: "game:supportbeam-tarnishedmetal-4x4-{metal}", quantity: 16}
 	},
 	{
 		ingredientPattern: "Y,B",
 		ingredients: {
 			"Y": {type: "Item", code: "betterruins:br-schematic-mechanical", "consume": false},
-			"B": {type: "Block", code: "game:supportbeam-tarnishedmetal-steel"},
-		},
-		width: 1,
-		height: 2,
-		output: {type: "Block", code: "game:supportbeam-tarnishedmetal-blistersteel" }
-	},
-	{
-		ingredientPattern: "Y,B",
-		ingredients: {
-			"Y": {type: "Item", code: "betterruins:br-schematic-mechanical", "consume": false},
-			"B": {type: "Block", code: "game:supportbeam-tarnishedmetal-blistersteel"},
+			"B": {type: "Block", code: "game:supportbeam-tarnishedmetal-4x4-steel"},
 		},
 		width: 1,
 		height: 2,
 		"recipeGroup": 333,
-		output: {type: "Block", code: "game:supportbeam-tarnishedmetal-steel" }
+		output: {type: "Block", code: "game:supportbeam-tarnishedmetal-4x4-blistersteel" }
 	},
 	{
 		ingredientPattern: "Y,B",
 		ingredients: {
 			"Y": {type: "Item", code: "betterruins:br-schematic-mechanical", "consume": false},
-			"B": {type: "Block", code: "game:supportbeam-tarnishedmetal-rusty-iron"},
-		},
-		width: 1,
-		height: 2,
-		output: {type: "Block", code: "game:supportbeam-tarnishedmetal-rust" }
-	},
-	{
-		ingredientPattern: "Y,B",
-		ingredients: {
-			"Y": {type: "Item", code: "betterruins:br-schematic-mechanical", "consume": false},
-			"B": {type: "Block", code: "game:supportbeam-tarnishedmetal-rust"},
+			"B": {type: "Block", code: "game:supportbeam-tarnishedmetal-4x4-blistersteel"},
 		},
 		width: 1,
 		height: 2,
 		"recipeGroup": 333,
-		output: {type: "Block", code: "game:supportbeam-tarnishedmetal-rusty-iron" }
+		output: {type: "Block", code: "game:supportbeam-tarnishedmetal-4x4-steel" }
+	},
+	{
+		ingredientPattern: "Y,B",
+		ingredients: {
+			"Y": {type: "Item", code: "betterruins:br-schematic-mechanical", "consume": false},
+			"B": {type: "Block", code: "game:supportbeam-tarnishedmetal-4x4-rusty-iron"},
+		},
+		width: 1,
+		height: 2,
+		"recipeGroup": 333,
+		output: {type: "Block", code: "game:supportbeam-tarnishedmetal-4x4-rust" }
+	},
+	{
+		ingredientPattern: "Y,B",
+		ingredients: {
+			"Y": {type: "Item", code: "betterruins:br-schematic-mechanical", "consume": false},
+			"B": {type: "Block", code: "game:supportbeam-tarnishedmetal-4x4-rust"},
+		},
+		width: 1,
+		height: 2,
+		"recipeGroup": 333,
+		output: {type: "Block", code: "game:supportbeam-tarnishedmetal-4x4-rusty-iron" }
 	},
 
 	{
