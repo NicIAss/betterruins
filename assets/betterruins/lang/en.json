@@ -488,7 +488,7 @@
     "item-br-schematic-jonasassembly": "Engineer's Assembly Blueprint",
     "betterruins:item-handbooktext-betterruins:br-schematic-jonasassembly": "<strong>Found in</strong>\nVery rare in any ruin",
     "item-br-schematic-mechanical": "Machinist's Mechanism Blueprint",
-    "betterruins:item-handbooktext-betterruins:br-schematic-mechanical": "<strong>Found in</strong>\nVery rare in any ruin",
+    "betterruins:item-handbooktext-betterruins:br-schematic-mechanical": "<strong>Found in</strong>\nVery rare in any ruin\n\nCraft three wooden or metal spur gears for the materials of two. Use matching materials throughout. Saw a 4×4 metal beam into four 2×2 beams.",
     "item-br-schematic-roofing": "Roofing Master's Blueprint",
     "betterruins:item-handbooktext-betterruins:br-schematic-roofing": "<strong>Found in</strong>\nRare in any ruin",
     "item-br-schematic-palisade": "Palisade Builder's Blueprint",

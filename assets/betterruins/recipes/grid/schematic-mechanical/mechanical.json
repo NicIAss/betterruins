@@ -8,7 +8,7 @@
         "recipeGroup": 333,
         "ingredients": {
             "X": {type: "Item", code: "betterruins:br-schematic-mechanical", "consume": false },
-            "B": {type: "Item", code: "game:plank-*" , quantity: 2},
+            "B": {type: "Item", code: "game:plank-{wood}" , quantity: 2},
             "F": {type: "Item", code: "game:fat-rendered" , quantity: 2},
             "S": {type: "Item", code: "game:stick" , quantity: 6},
             "H": {type: "Item", code: "game:hammer-*", isTool: true, toolDurabilityCost: 5 },
@@ -17,7 +17,8 @@
         },
         "width": 3,
         "height": 3,
-        "output": {type: "Item", code: "game:largegearsection-wood" , quantity: 2 }
+        allowedVariants: { wood: ["birch", "oak", "maple", "pine", "acacia", "kapok", "baldcypress", "larch", "redwood", "ebony", "walnut", "willow", "purpleheart"] },
+        "output": {type: "Item", code: "game:largegearsection-wood" , quantity: 2, attributes: { wood: "{wood}" } }
         
     },
        
@@ -68,14 +69,15 @@
 			"X": { type: "item", code: "game:saw-*", isTool: true, toolDurabilityCost: 10 },
 			"H": { type: "item", code: "game:hammer-*", isTool: true, toolDurabilityCost: 10 },
 			"C": { type: "item", code: "game:chisel-*", isTool: true, toolDurabilityCost: 10 },
-			"S": { type: "block", code: "game:log-placed-*-ud" , quantity: 2 },
+			"S": { type: "block", code: "game:log-placed-{wood}-ud" , quantity: 2 },
 			"R": { type: "item", code: "game:resin" },
 			"P": { type: "item", code: "game:stick" , quantity: 2 },
 			"F": { type: "item", code: "game:fat-rendered" }
 		},
 		width: 3,
 		height: 3,
-		output: { type: "block", code: "game:angledgears-s", quantity: 2 }
+		allowedVariants: { wood: ["birch", "oak", "maple", "pine", "acacia", "kapok", "baldcypress", "larch", "redwood", "ebony", "walnut", "willow", "purpleheart"] },
+		output: { type: "block", code: "game:angledgears-s", quantity: 2, attributes: { wood: "{wood}" } }
 	},
 	{
 		ingredientPattern: "HXY,PCP,RSF",
@@ -85,14 +87,14 @@
 			"X": { type: "item", code: "game:saw-*", isTool: true, toolDurabilityCost: 10 },
 			"H": { type: "item", code: "game:hammer-*", isTool: true, toolDurabilityCost: 10 },
 			"C": { type: "item", code: "game:chisel-*", isTool: true, toolDurabilityCost: 10 },
-			"S": { type: "block", code: "game:logsection-placed-*-ud" , quantity: 2 },
+			"S": { type: "block", code: "game:logsection-placed-redwood-*-ud" , quantity: 2 },
 			"R": { type: "item", code: "game:resin" },
 			"P": { type: "item", code: "game:stick" , quantity: 2 },
 			"F": { type: "item", code: "game:fat-rendered" }
 		},
 		width: 3,
 		height: 3,
-		output: { type: "block", code: "game:angledgears-s", quantity: 2 }
+		output: { type: "block", code: "game:angledgears-s", quantity: 2, attributes: { wood: "redwood" } }
 	},
 
 
@@ -109,12 +111,13 @@
             "Y": {type: "Item", code: "betterruins:br-schematic-mechanical", "consume": false },
 			"H": { type: "item", code: "game:hammer-*", isTool: true, toolDurabilityCost: 30 },
 			"C": { type: "item", code: "game:chisel-*", isTool: true, toolDurabilityCost: 30 },
-			"S": { type: "block", code: "game:log-placed-*-ud", name: "wood" , quantity: 3 },
+			"S": { type: "block", code: "game:log-placed-{wood}-ud" , quantity: 3 },
 			"F": { type: "item", code: "game:fat-rendered" }
 		},
 		width: 2,
 		height: 3,
-		output: { type: "block", code: "game:woodenaxle-ud", quantity: 6 }
+		allowedVariants: { wood: ["birch", "oak", "maple", "pine", "acacia", "kapok", "baldcypress", "larch", "redwood", "ebony", "walnut", "willow", "purpleheart"] },
+		output: { type: "block", code: "game:woodenaxle-ud", quantity: 6, attributes: { wood: "{wood}" } }
 	},
 	{
 		ingredientPattern: "HY,C_,SF",
@@ -123,12 +126,12 @@
             "Y": {type: "Item", code: "betterruins:br-schematic-mechanical", "consume": false },
 			"H": { type: "item", code: "game:hammer-*", isTool: true, toolDurabilityCost: 30 },
 			"C": { type: "item", code: "game:chisel-*", isTool: true, toolDurabilityCost: 30 },
-			"S": { type: "block", code: "game:logsection-placed-*-ud" , quantity: 3 },
+			"S": { type: "block", code: "game:logsection-placed-redwood-*-ud" , quantity: 3 },
 			"F": { type: "item", code: "game:fat-rendered" }
 		},
 		width: 2,
 		height: 3,
-		output: { type: "block", code: "game:woodenaxle-ud", quantity: 6 }
+		output: { type: "block", code: "game:woodenaxle-ud", quantity: 6, attributes: { wood: "redwood" } }
 	},
 
 

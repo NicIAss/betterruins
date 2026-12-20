@@ -1,0 +1,111 @@
+[
+    {
+        "ingredientPattern": "HCX,YLS,R_F",
+        "recipeGroup": 333,
+        "ingredients": {
+            "Y": {"type": "item", "code": "betterruins:br-schematic-mechanical", "consume": false},
+            "H": {"type": "item", "tags": ["tool-hammer"], "isTool": true, "toolDurabilityCost": 20},
+            "C": {"type": "item", "tags": ["tool-chisel"], "isTool": true, "toolDurabilityCost": 20},
+            "X": {"type": "item", "tags": ["tool-saw"], "isTool": true, "toolDurabilityCost": 20},
+            "L": {"type": "block", "code": "game:log-placed-{wood}-ud", "quantity": 2},
+            "S": {"type": "item", "code": "game:stick", "quantity": 24},
+            "R": {"type": "item", "code": "game:resin", "quantity": 2},
+            "F": {"type": "item", "code": "game:fat-rendered", "quantity": 2}
+        },
+        "allowedVariants": {"wood": ["birch", "oak", "maple", "pine", "acacia", "kapok", "baldcypress", "larch", "redwood", "ebony", "walnut", "willow", "purpleheart"]},
+        "width": 3,
+        "height": 3,
+        "output": {"type": "block", "code": "game:spurgear12-s", "quantity": 3, "attributes": {"wood": "{wood}"}}
+    },
+    {
+        "ingredientPattern": "HCX,YLS,R_F",
+        "recipeGroup": 333,
+        "ingredients": {
+            "Y": {"type": "item", "code": "betterruins:br-schematic-mechanical", "consume": false},
+            "H": {"type": "item", "tags": ["tool-hammer"], "isTool": true, "toolDurabilityCost": 20},
+            "C": {"type": "item", "tags": ["tool-chisel"], "isTool": true, "toolDurabilityCost": 20},
+            "X": {"type": "item", "tags": ["tool-saw"], "isTool": true, "toolDurabilityCost": 20},
+            "L": {"type": "block", "code": "game:logsection-placed-redwood-*-ud", "quantity": 2},
+            "S": {"type": "item", "code": "game:stick", "quantity": 24},
+            "R": {"type": "item", "code": "game:resin", "quantity": 2},
+            "F": {"type": "item", "code": "game:fat-rendered", "quantity": 2}
+        },
+        "width": 3,
+        "height": 3,
+        "output": {"type": "block", "code": "game:spurgear12-s", "quantity": 3, "attributes": {"wood": "redwood"}}
+    },
+    {
+        "ingredientPattern": "HCX,YLS,RPF",
+        "recipeGroup": 333,
+        "ingredients": {
+            "Y": {"type": "item", "code": "betterruins:br-schematic-mechanical", "consume": false},
+            "H": {"type": "item", "tags": ["tool-hammer"], "isTool": true, "toolDurabilityCost": 30},
+            "C": {"type": "item", "tags": ["tool-chisel"], "isTool": true, "toolDurabilityCost": 30},
+            "X": {"type": "item", "tags": ["tool-saw"], "isTool": true, "toolDurabilityCost": 30},
+            "L": {"type": "block", "code": "game:log-placed-{wood}-ud", "quantity": 2},
+            "S": {"type": "item", "code": "game:stick", "quantity": 32},
+            "R": {"type": "item", "code": "game:resin", "quantity": 2},
+            "F": {"type": "item", "code": "game:fat-rendered", "quantity": 2},
+            "P": {"type": "item", "code": "game:plank-{wood}", "quantity": 16}
+        },
+        "allowedVariants": {"wood": ["birch", "oak", "maple", "pine", "acacia", "kapok", "baldcypress", "larch", "redwood", "ebony", "walnut", "willow", "purpleheart"]},
+        "width": 3,
+        "height": 3,
+        "output": {"type": "block", "code": "game:spurgear-s", "quantity": 3, "attributes": {"wood": "{wood}"}}
+    },
+    {
+        "ingredientPattern": "HCX,YLS,RPF",
+        "recipeGroup": 333,
+        "ingredients": {
+            "Y": {"type": "item", "code": "betterruins:br-schematic-mechanical", "consume": false},
+            "H": {"type": "item", "tags": ["tool-hammer"], "isTool": true, "toolDurabilityCost": 30},
+            "C": {"type": "item", "tags": ["tool-chisel"], "isTool": true, "toolDurabilityCost": 30},
+            "X": {"type": "item", "tags": ["tool-saw"], "isTool": true, "toolDurabilityCost": 30},
+            "L": {"type": "block", "code": "game:logsection-placed-redwood-*-ud", "quantity": 2},
+            "S": {"type": "item", "code": "game:stick", "quantity": 32},
+            "R": {"type": "item", "code": "game:resin", "quantity": 2},
+            "F": {"type": "item", "code": "game:fat-rendered", "quantity": 2},
+            "P": {"type": "item", "code": "game:plank-redwood", "quantity": 16}
+        },
+        "width": 3,
+        "height": 3,
+        "output": {"type": "block", "code": "game:spurgear-s", "quantity": 3, "attributes": {"wood": "redwood"}}
+    },
+    {
+        "ingredientPattern": "HCX,YLS,RBF",
+        "recipeGroup": 333,
+        "ingredients": {
+            "Y": {"type": "item", "code": "betterruins:br-schematic-mechanical", "consume": false},
+            "H": {"type": "item", "tags": ["tool-hammer"], "isTool": true, "toolDurabilityCost": 45},
+            "C": {"type": "item", "tags": ["tool-chisel"], "isTool": true, "toolDurabilityCost": 45},
+            "X": {"type": "item", "tags": ["tool-saw"], "isTool": true, "toolDurabilityCost": 45},
+            "L": {"type": "block", "code": "game:log-placed-{wood}-ud", "quantity": 2},
+            "S": {"type": "item", "code": "game:stick", "quantity": 48},
+            "R": {"type": "item", "code": "game:resin", "quantity": 4},
+            "F": {"type": "item", "code": "game:fat-rendered", "quantity": 4},
+            "B": {"type": "block", "code": "game:supportbeam-{wood}", "quantity": 16}
+        },
+        "allowedVariants": {"wood": ["birch", "oak", "maple", "pine", "acacia", "kapok", "baldcypress", "larch", "redwood", "ebony", "walnut", "willow", "purpleheart"]},
+        "width": 3,
+        "height": 3,
+        "output": {"type": "block", "code": "game:spurgear24-s", "quantity": 3, "attributes": {"wood": "{wood}"}}
+    },
+    {
+        "ingredientPattern": "HCX,YLS,RBF",
+        "recipeGroup": 333,
+        "ingredients": {
+            "Y": {"type": "item", "code": "betterruins:br-schematic-mechanical", "consume": false},
+            "H": {"type": "item", "tags": ["tool-hammer"], "isTool": true, "toolDurabilityCost": 45},
+            "C": {"type": "item", "tags": ["tool-chisel"], "isTool": true, "toolDurabilityCost": 45},
+            "X": {"type": "item", "tags": ["tool-saw"], "isTool": true, "toolDurabilityCost": 45},
+            "L": {"type": "block", "code": "game:logsection-placed-redwood-*-ud", "quantity": 2},
+            "S": {"type": "item", "code": "game:stick", "quantity": 48},
+            "R": {"type": "item", "code": "game:resin", "quantity": 4},
+            "F": {"type": "item", "code": "game:fat-rendered", "quantity": 4},
+            "B": {"type": "block", "code": "game:supportbeam-redwood", "quantity": 16}
+        },
+        "width": 3,
+        "height": 3,
+        "output": {"type": "block", "code": "game:spurgear24-s", "quantity": 3, "attributes": {"wood": "redwood"}}
+    }
+]

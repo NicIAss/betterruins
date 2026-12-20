@@ -1,0 +1,15 @@
+{
+    "ingredientPattern": "YS,B_",
+    "recipeGroup": 333,
+    "ingredients": {
+        "Y": { "type": "item", "code": "betterruins:br-schematic-mechanical", "consume": false },
+        "S": { "type": "item", "tags": ["tool-saw"], "isTool": true, "toolDurabilityCost": 3 },
+        "B": { "type": "block", "code": "game:supportbeam-tarnishedmetal-4x4-{metal}" }
+    },
+    "allowedVariants": {
+        "metal": ["bismuthbronze", "blackbronze", "blistersteel", "brass", "copper", "iron", "lead", "rust", "rusty-iron", "steel"]
+    },
+    "width": 2,
+    "height": 2,
+    "output": { "type": "block", "code": "game:supportbeam-tarnishedmetal-2x2-{metal}", "quantity": 4 }
+}
