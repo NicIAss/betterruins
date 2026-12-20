@@ -1,0 +1,16 @@
+[
+    {
+        "ingredientPattern": "YS,LN",
+        "recipeGroup": 333,
+        "ingredients": {
+            "Y": {"type": "item", "code": "betterruins:br-schematic-farmer", "consume": false},
+            "S": {"type": "item", "code": "game:linensack"},
+            "L": {"type": "item", "code": "game:leather-normal-*", "quantity": 1},
+            "N": {"type": "item", "code": "game:metalnailsandstrips-{metal}", "quantity": 1}
+        },
+        "allowedVariants": {"metal": ["copper", "brass", "blackbronze", "tinbronze", "bismuthbronze", "iron", "silver", "gold", "meteoriciron", "steel", "electrum"]},
+        "width": 2,
+        "height": 2,
+        "output": {"type": "item", "code": "game:herbalistbag"}
+    }
+]
