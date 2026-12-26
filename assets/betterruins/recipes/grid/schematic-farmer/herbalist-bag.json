@@ -11,6 +11,6 @@
         "allowedVariants": {"metal": ["copper", "brass", "blackbronze", "tinbronze", "bismuthbronze", "iron", "silver", "gold", "meteoriciron", "steel", "electrum"]},
         "width": 2,
         "height": 2,
-        "output": {"type": "item", "code": "game:herbalistbag"}
+        "output": {"type": "item", "code": "game:herbalismbag"}
     }
 ]

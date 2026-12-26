@@ -5,10 +5,11 @@
         "ingredients": {
             "Y": {"type": "item", "code": "betterruins:br-schematic-weaver", "consume": false},
             "S": {"type": "item", "code": "game:sewingkit"},
-            "N": {"type": "item", "code": "game:metalnailsandstrips-*", "quantity": 1}
+            "N": {"type": "item", "code": "game:metalnailsandstrips-{metal}", "quantity": 1}
         },
+        "allowedVariants": {"metal": ["copper", "tinbronze", "bismuthbronze", "blackbronze", "iron", "meteoriciron", "steel"]},
         "width": 2,
         "height": 2,
-        "output": {"type": "item", "code": "game:stitchingkit-metal"}
+        "output": {"type": "item", "code": "game:stitchingkit-{metal}"}
     }
 ]
