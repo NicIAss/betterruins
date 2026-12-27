@@ -1,0 +1,110 @@
+[
+  {
+    "file": "betterruins:recipes/grid/schematic-glassmaker/glass.json",
+    "op": "replace",
+    "path": "/0/ingredients/Q/quantity",
+    "value": 3,
+    "side": "Server",
+    "dependsOn": [
+      {
+        "modid": "bricklayers"
+      }
+    ]
+  },
+  {
+    "file": "betterruins:recipes/grid/schematic-glassmaker/glass.json",
+    "op": "replace",
+    "path": "/1/ingredients/Q/quantity",
+    "value": 3,
+    "side": "Server",
+    "dependsOn": [
+      {
+        "modid": "bricklayers"
+      }
+    ]
+  },
+  {
+    "file": "betterruins:recipes/grid/schematic-glassmaker/glass.json",
+    "op": "replace",
+    "path": "/2/ingredients/Q/quantity",
+    "value": 3,
+    "side": "Server",
+    "dependsOn": [
+      {
+        "modid": "bricklayers"
+      }
+    ]
+  },
+  {
+    "file": "betterruins:recipes/grid/schematic-glassmaker/glass.json",
+    "op": "replace",
+    "path": "/3/ingredients/Q/quantity",
+    "value": 3,
+    "side": "Server",
+    "dependsOn": [
+      {
+        "modid": "bricklayers"
+      }
+    ]
+  },
+  {
+    "file": "betterruins:recipes/grid/schematic-glassmaker/glass.json",
+    "op": "replace",
+    "path": "/4/ingredients/Q/quantity",
+    "value": 3,
+    "side": "Server",
+    "dependsOn": [
+      {
+        "modid": "bricklayers"
+      }
+    ]
+  },
+  {
+    "file": "betterruins:recipes/grid/schematic-glassmaker/glass.json",
+    "op": "replace",
+    "path": "/5/ingredients/Q/quantity",
+    "value": 3,
+    "side": "Server",
+    "dependsOn": [
+      {
+        "modid": "bricklayers"
+      }
+    ]
+  },
+  {
+    "file": "betterruins:recipes/grid/schematic-glassmaker/glass.json",
+    "op": "replace",
+    "path": "/6/ingredients/Q/quantity",
+    "value": 3,
+    "side": "Server",
+    "dependsOn": [
+      {
+        "modid": "bricklayers"
+      }
+    ]
+  },
+  {
+    "file": "betterruins:recipes/grid/schematic-glassmaker/glass.json",
+    "op": "replace",
+    "path": "/7/ingredients/Q/quantity",
+    "value": 3,
+    "side": "Server",
+    "dependsOn": [
+      {
+        "modid": "bricklayers"
+      }
+    ]
+  },
+  {
+    "file": "betterruins:recipes/grid/schematic-glassmaker/glass.json",
+    "op": "replace",
+    "path": "/8/ingredients/Q/quantity",
+    "value": 3,
+    "side": "Server",
+    "dependsOn": [
+      {
+        "modid": "bricklayers"
+      }
+    ]
+  }
+]

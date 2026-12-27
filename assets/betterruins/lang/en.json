@@ -578,6 +578,7 @@
     "ogdredvillage_spawn_chance": "Ogdreds Village Spawn Chance",
     "femursnappervillage_spawn_chance": "FemurSnappers Village Spawn Chance",
     "villagestonesrowlyart_spawn_chance": "Rowdyarts Village Spawn Chance",
+    "fallowfieldsvillage_spawn_chance": "Fallowfields Village Spawn Chance",
     "largeruins_spawn_chance": "Large Ruins Spawn Chance",
     "mediumruins_spawn_chance": "Medium Ruins Spawn Chance",
     "desertruins_spawn_chance": "Desert Ruins Spawn Chance",
@@ -892,7 +893,8 @@
     "betterruins:You lost it!? So the rumours are true, you Seraphs really do have rifts inside your skulls.  Ah, nevermind. I remember the way well enough. Hard to forget that gruelling hike back here. Give me but a moment, I'll draw you up another.": "You lost it!? So the rumours are true, you Seraphs really do have rifts inside your skulls.  Ah, nevermind. I remember the way well enough. Hard to forget that gruelling hike back here. Give me but a moment, I'll draw you up another.",
 
     "betterruins:megastructure_undergroundcastle": "Megastructure Underground Castle",
-    "betterruins:megastructure_mountaincastle": "Megastructure Mountain Castle"
+    "betterruins:megastructure_mountaincastle": "Megastructure Mountain Castle",
+    "betterruins:megastructure_cavecomplex": "Megastructure Cave Complex"
 
 
 

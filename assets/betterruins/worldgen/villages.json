@@ -1174,6 +1174,189 @@
 				"game:soil-low-none"
 			],
 			"rockTypeRemapGroup": "standard"
+		},
+		{
+			"name": "village-fallowfields",
+			"code": "village-fallowfields",
+			"group": "village-fallowfields",
+			"minGroupDistance": 1500,
+			"chance": 0.11,
+			"minY": 0,
+			"generator": "LooselyGrouped",
+			"quantityStructures": {
+				"avg": 9,
+				"var": 2,
+				"dist": "InvExp"
+			},
+			"schematics": [
+				{
+					"path": "overground/main/village-fallowfields/houses/fallowfields-house1-o4",
+					"weight": 300,
+					"minQuantity": 0,
+					"maxQuantity": 1
+				},
+				{
+					"path": "overground/main/village-fallowfields/houses/fallowfields-house2-o4",
+					"weight": 300,
+					"minQuantity": 0,
+					"maxQuantity": 1
+				},
+				{
+					"path": "overground/main/village-fallowfields/houses/fallowfields-house3-o4",
+					"weight": 300,
+					"minQuantity": 0,
+					"maxQuantity": 1
+				},
+				{
+					"path": "overground/main/village-fallowfields/houses/fallowfields-house4-o4",
+					"weight": 300,
+					"minQuantity": 0,
+					"maxQuantity": 1
+				},
+				{
+					"path": "overground/main/village-fallowfields/houses/fallowfields-house5-o4",
+					"weight": 300,
+					"minQuantity": 0,
+					"maxQuantity": 1
+				},
+				{
+					"path": "overground/main/village-fallowfields/houses/fallowfields-house6-o4",
+					"weight": 300,
+					"minQuantity": 0,
+					"maxQuantity": 1
+				},
+				{
+					"path": "overground/main/village-fallowfields/houses/fallowfields-house7-o4",
+					"weight": 300,
+					"minQuantity": 0,
+					"maxQuantity": 1
+				},
+				{
+					"path": "overground/main/village-fallowfields/houses/fallowfields-house8-o4",
+					"weight": 300,
+					"minQuantity": 0,
+					"maxQuantity": 1
+				},
+				{
+					"path": "overground/main/village-fallowfields/houses/fallowfields-house9-o4",
+					"weight": 300,
+					"minQuantity": 0,
+					"maxQuantity": 1
+				},
+				{
+					"path": "overground/main/village-fallowfields/houses/fallowfields-house10-o4",
+					"weight": 300,
+					"minQuantity": 0,
+					"maxQuantity": 1
+				},
+				{
+					"path": "overground/main/village-fallowfields/trees/fallowfields-tree1-o4",
+					"weight": 100,
+					"minQuantity": 0,
+					"maxQuantity": 1
+				},
+				{
+					"path": "overground/main/village-fallowfields/trees/fallowfields-tree2-o4",
+					"weight": 100,
+					"minQuantity": 0,
+					"maxQuantity": 1
+				},
+				{
+					"path": "overground/main/village-fallowfields/trees/fallowfields-tree3-o4",
+					"weight": 100,
+					"minQuantity": 0,
+					"maxQuantity": 1
+				},
+				{
+					"path": "overground/main/village-fallowfields/trees/fallowfields-tree4-o4",
+					"weight": 100,
+					"minQuantity": 0,
+					"maxQuantity": 1
+				},
+				{
+					"path": "overground/main/village-fallowfields/trees/fallowfields-tree5-o4",
+					"weight": 100,
+					"minQuantity": 0,
+					"maxQuantity": 1
+				},
+				{
+					"path": "overground/main/village-fallowfields/trees/fallowfields-tree6-o4",
+					"weight": 100,
+					"minQuantity": 0,
+					"maxQuantity": 1
+				},
+				{
+					"path": "overground/main/village-fallowfields/trees/fallowfields-tree7-o9",
+					"weight": 100,
+					"minQuantity": 0,
+					"maxQuantity": 1
+				},
+				{
+					"path": "overground/main/village-fallowfields/trees/fallowfields-tree8-o4",
+					"weight": 100,
+					"minQuantity": 0,
+					"maxQuantity": 1
+				},
+				{
+					"path": "overground/main/village-fallowfields/trees/fallowfields-tree9-o4",
+					"weight": 100,
+					"minQuantity": 0,
+					"maxQuantity": 1
+				},
+				{
+					"path": "overground/main/village-fallowfields/trees/fallowfields-tree10-o4",
+					"weight": 100,
+					"minQuantity": 0,
+					"maxQuantity": 1
+				},
+				{
+					"path": "overground/main/village-fallowfields/trees/fallowfields-tree11-o4",
+					"weight": 100,
+					"minQuantity": 0,
+					"maxQuantity": 1
+				},
+				{
+					"path": "overground/main/village-fallowfields/trees/fallowfields-tree12-o4",
+					"weight": 100,
+					"minQuantity": 0,
+					"maxQuantity": 1
+				},
+				{
+					"path": "overground/main/village-fallowfields/trees/fallowfields-tree13-o4",
+					"weight": 100,
+					"minQuantity": 0,
+					"maxQuantity": 1
+				},
+				{
+					"path": "overground/main/village-fallowfields/trees/fallowfields-tree14-o4",
+					"weight": 100,
+					"minQuantity": 0,
+					"maxQuantity": 1
+				},
+				{
+					"path": "overground/main/village-fallowfields/trees/fallowfields-tree15-o4",
+					"weight": 100,
+					"minQuantity": 0,
+					"maxQuantity": 1
+				},
+				{
+					"path": "overground/main/village-fallowfields/trees/fallowfields-tree16-o4",
+					"weight": 100,
+					"minQuantity": 0,
+					"maxQuantity": 1
+				},
+				{
+					"path": "overground/main/village-fallowfields/windmill/fallowfields-windmill1-o4",
+					"weight": 100,
+					"minQuantity": 1,
+					"maxQuantity": 1
+				}
+			],
+			"replacewithblocklayers": [
+				"game:soil-verylow-none",
+				"game:gravel-granite"
+			],
+			"rockTypeRemapGroup": "standard"
 		}
 	]
 }
