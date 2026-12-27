@@ -2,6 +2,25 @@
   {
     "file": "game:itemtypes/meta/textureflipper.json",
     "op": "add",
+    "path": "/attributes/shelvable",
+    "value": "SingleCenter",
+    "side": "Server"
+  },
+  {
+    "file": "game:itemtypes/meta/textureflipper.json",
+    "op": "add",
+    "path": "/attributes/onshelfTransform",
+    "value": {
+      "origin": {"x": 0.5, "y": 0, "z": 0.5},
+      "translation": {"x": -0.0044, "y": 0.039, "z": -0.0027},
+      "rotation": {"x": 0, "y": 0, "z": 8},
+      "scale": 0.85
+    },
+    "side": "Server"
+  },
+  {
+    "file": "game:itemtypes/meta/textureflipper.json",
+    "op": "add",
     "path": "/attributes/displayable",
     "value": {
       "shelf": {

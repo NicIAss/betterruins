@@ -2,13 +2,32 @@
   {
     "file": "game:itemtypes/meta/decalcan.json",
     "op": "add",
+    "path": "/attributes/shelvable",
+    "value": "SingleCenter",
+    "side": "Server"
+  },
+  {
+    "file": "game:itemtypes/meta/decalcan.json",
+    "op": "add",
+    "path": "/attributes/onshelfTransform",
+    "value": {
+      "origin": {"x": 0.5, "y": 0, "z": 0.5},
+      "translation": {"x": -0.01, "y": 0.132, "z": 0.1217},
+      "rotation": {"x": -80, "y": 85, "z": 3},
+      "scale": 0.6
+    },
+    "side": "Server"
+  },
+  {
+    "file": "game:itemtypes/meta/decalcan.json",
+    "op": "add",
     "path": "/attributes/displayable",
     "value": {
       "shelf": {
         "size": { "width": 13, "height": 4.75, "length": 5 },
         "transform": {
           "origin": { "x": 0.5, "y": 0, "z": 0.5 },
-          "translation": { "x": -0.0094, "y": 0.024, "z": 0.13 },
+          "translation": { "x": -0.01, "y": 0.132, "z": 0.1217 },
           "rotation": { "x": -80, "y": 85, "z": 3 },
           "scale": 0.6
         },
