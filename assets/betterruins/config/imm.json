@@ -869,6 +869,33 @@
 							"Path": "villageTypes/[11]/minGroupDistance"
 						}
 					]
+				},
+				{
+					"Type": "Decimal",
+					"Label": "betterruins:fallowfieldsvillage_spawn_chance",
+					"Description": "betterruins:universal_spawnchance_comment",
+					"Code": "FALLOWFIELDSVILLAGE_SPAWN_CHANCE",
+					"Default": 1.0,
+					"Targets": [
+						{
+							"Asset": "betterruins:worldgen/villages.json",
+							"Path": "villageTypes/[13]/chance",
+							"Expression": "Setting * Current"
+						}
+					]
+				},
+				{
+					"Type": "Integer",
+					"Label": "betterruins:villages_min_distance",
+					"Description": "betterruins:universal_mindistance_comment",
+					"Code": "FALLOWFIELDSVILLAGE_MIN_DISTANCE",
+					"Default": 1500,
+					"Targets": [
+						{
+							"Asset": "betterruins:worldgen/villages.json",
+							"Path": "villageTypes/[13]/minGroupDistance"
+						}
+					]
 				}
 			]
 		},
@@ -1061,7 +1088,8 @@
 							"Paths": [
 								"structures/[112..120]/chance",
 								"structures/[125..126]/chance",
-								"structures/[128]/chance"
+								"structures/[128]/chance",
+								"structures/[132]/chance"
 							],
 							"Expression": "Setting * Current"
 						}
@@ -1079,7 +1107,8 @@
 							"Paths": [
 								"structures/[112..120]/minGroupDistance",
 								"structures/[125..126]/minGroupDistance",
-								"structures/[128]/minGroupDistance"
+								"structures/[128]/minGroupDistance",
+								"structures/[132]/minGroupDistance"
 							]
 						}
 					]
@@ -1096,7 +1125,8 @@
 							"Paths": [
 								"structures/[112..120]/MinSpawnDistance",
 								"structures/[125..126]/MinSpawnDistance",
-								"structures/[128]/MinSpawnDistance"
+								"structures/[128]/MinSpawnDistance",
+								"structures/[132]/MinSpawnDistance"
 							]
 						}
 					]

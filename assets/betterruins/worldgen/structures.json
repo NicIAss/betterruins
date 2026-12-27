@@ -662,7 +662,34 @@
 		"overground/main/village-ruins-par/village-ruins-par-2-o5": -4,
 		"overground/main/village-ruins-par/village-ruins-par-3-o4": -3,
 		"overground/main/village-ruins-par/village-ruins-par-4-o4": -3,
-		"overground/main/village-ruins-par/village-ruins-par-5-o4": -3
+		"overground/main/village-ruins-par/village-ruins-par-5-o4": -3,
+		"overground/main/village-fallowfields/houses/fallowfields-house1-o4": -4,
+		"overground/main/village-fallowfields/houses/fallowfields-house2-o4": -4,
+		"overground/main/village-fallowfields/houses/fallowfields-house3-o4": -4,
+		"overground/main/village-fallowfields/houses/fallowfields-house4-o4": -4,
+		"overground/main/village-fallowfields/houses/fallowfields-house5-o4": -4,
+		"overground/main/village-fallowfields/houses/fallowfields-house6-o4": -4,
+		"overground/main/village-fallowfields/houses/fallowfields-house7-o4": -4,
+		"overground/main/village-fallowfields/houses/fallowfields-house8-o4": -4,
+		"overground/main/village-fallowfields/houses/fallowfields-house9-o4": -4,
+		"overground/main/village-fallowfields/houses/fallowfields-house10-o4": -4,
+		"overground/main/village-fallowfields/trees/fallowfields-tree1-o4": -4,
+		"overground/main/village-fallowfields/trees/fallowfields-tree2-o4": -4,
+		"overground/main/village-fallowfields/trees/fallowfields-tree3-o4": -4,
+		"overground/main/village-fallowfields/trees/fallowfields-tree4-o4": -4,
+		"overground/main/village-fallowfields/trees/fallowfields-tree5-o4": -4,
+		"overground/main/village-fallowfields/trees/fallowfields-tree6-o4": -4,
+		"overground/main/village-fallowfields/trees/fallowfields-tree7-o9": -9,
+		"overground/main/village-fallowfields/trees/fallowfields-tree8-o4": -4,
+		"overground/main/village-fallowfields/trees/fallowfields-tree9-o4": -4,
+		"overground/main/village-fallowfields/trees/fallowfields-tree10-o4": -4,
+		"overground/main/village-fallowfields/trees/fallowfields-tree11-o4": -4,
+		"overground/main/village-fallowfields/trees/fallowfields-tree12-o4": -4,
+		"overground/main/village-fallowfields/trees/fallowfields-tree13-o4": -4,
+		"overground/main/village-fallowfields/trees/fallowfields-tree14-o4": -4,
+		"overground/main/village-fallowfields/trees/fallowfields-tree15-o4": -4,
+		"overground/main/village-fallowfields/trees/fallowfields-tree16-o4": -4,
+		"overground/main/village-fallowfields/windmill/fallowfields-windmill1-o4": -4
 	},
 	"structures": [
 		{
@@ -3583,6 +3610,32 @@
 			"offsety": -45,
 			"MaxBelowSealevel": 3,
 			"MinSpawnDistance": 2500
+		},
+		{
+			"code": "yapludepatte-waystones",
+			"name": "yapludepatte-waystones",
+			"group": "specialwaystones",
+			"minGroupDistance": 5000,
+			"replacewithblocklayers": [
+				"game:soil-low-none",
+				"game:soil-medium-none",
+				"game:soil-medium-normal",
+				"game:soil-low-normal",
+				"game:forestfloor-1",
+				"game:soil-verylow-normal",
+				"game:soil-verylow-none",
+				"game:soil-verylow-sparse",
+				"game:soil-verylow-verysparse"
+			],
+			"chance": 0.005,
+			"schematics": [
+				"overground/special/waystones/yapludepatte/o3/waystone-welshcross-yapludepatte-o3"
+			],
+			"rockTypeRemapGroup": "standard",
+			"minY": 1,
+			"offsety": -3,
+			"MaxBelowSealevel": 0,
+			"MinSpawnDistance": 600
 		}
 	]
 }

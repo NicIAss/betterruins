@@ -1,0 +1,18 @@
+[
+    {
+        "ingredientPattern": "YF_,HRW,_N_",
+        "recipeGroup": 333,
+        "ingredients": {
+            "Y": {"type": "item", "code": "betterruins:br-schematic-mechanical", "consume": false},
+            "H": {"type": "item", "tags": ["tool-hammer"], "isTool": true, "toolDurabilityCost": 10},
+            "W": {"type": "item", "tags": ["tool-wrench"], "isTool": true, "toolDurabilityCost": 10},
+            "F": {"type": "item", "code": "game:fat-rendered", "quantity": 2},
+            "R": {"type": "item", "code": "game:rod-{metal}", "quantity": 2},
+            "N": {"type": "item", "code": "game:metalnailsandstrips-{metal}", "quantity": 4}
+        },
+        "allowedVariants": {"metal": ["iron", "meteoriciron", "steel"]},
+        "width": 3,
+        "height": 3,
+        "output": {"type": "block", "code": "game:metalaxle-ud", "quantity": 3, "attributes": {"metal": "{metal}"}}
+    }
+]

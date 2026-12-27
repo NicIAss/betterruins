@@ -1,0 +1,31 @@
+[
+    {
+        "ingredientPattern": "PYL,_F_",
+        "recipeGroup": 333,
+        "ingredients": {
+            "Y": {"type": "item", "code": "betterruins:br-schematic-mechanical", "consume": false},
+            "P": {"type": "item", "code": "game:plank-{wood}", "quantity": 2},
+            "F": {"type": "item", "code": "game:fat-rendered"},
+            "L": {"type": "item", "code": "game:plank-{wood}", "quantity": 3}
+        },
+        "allowedVariants": {"wood": ["birch", "oak", "maple", "pine", "acacia", "kapok", "baldcypress", "larch", "redwood", "ebony", "walnut", "willow", "purpleheart"]},
+        "width": 3,
+        "height": 2,
+        "output": {"type": "block", "code": "game:woodentoggle-ns", "attributes": {"wood": "{wood}"}}
+    },
+    {
+        "ingredientPattern": "HCR,YA_",
+        "recipeGroup": 333,
+        "ingredients": {
+            "Y": {"type": "item", "code": "betterruins:br-schematic-mechanical", "consume": false},
+            "H": {"type": "item", "tags": ["tool-hammer"], "isTool": true, "toolDurabilityCost": 33},
+            "C": {"type": "item", "tags": ["tool-chisel"], "isTool": true, "toolDurabilityCost": 13},
+            "R": {"type": "item", "code": "game:resin", "quantity": 2},
+            "A": {"type": "block", "code": "game:woodenaxle-ud", "attributes": {"wood": "{wood}"}, "recipeAttributes": {"attributeWildcards": ["wood"]}}
+        },
+        "allowedVariants": {"wood": ["birch", "oak", "maple", "pine", "acacia", "kapok", "baldcypress", "larch", "redwood", "ebony", "walnut", "willow", "purpleheart"]},
+        "width": 3,
+        "height": 2,
+        "output": {"type": "item", "code": "game:helvehammertoggle", "attributes": {"wood": "{wood}"}}
+    }
+]

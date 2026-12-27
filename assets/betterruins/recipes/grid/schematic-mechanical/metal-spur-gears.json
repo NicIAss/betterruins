@@ -1,0 +1,56 @@
+[
+    {
+        "ingredientPattern": "HCW,GRY,N_N",
+        "recipeGroup": 333,
+        "ingredients": {
+            "Y": {"type": "item", "code": "betterruins:br-schematic-mechanical", "consume": false},
+            "H": {"type": "item", "tags": ["tool-hammer"], "isTool": true, "toolDurabilityCost": 60},
+            "C": {"type": "item", "tags": ["tool-chisel"], "isTool": true, "toolDurabilityCost": 60},
+            "W": {"type": "item", "code": "game:wrench-{tool}", "isTool": true, "toolDurabilityCost": 60},
+            "G": {"type": "item", "code": "game:gearteeth-{metal}", "quantity": 2},
+            "R": {"type": "item", "code": "game:rod-{metal}", "quantity": 6},
+            "N": {"type": "item", "code": "game:metalnailsandstrips-{metal}", "quantity": 4}
+        },
+        "allowedVariants": {"metal": ["iron", "meteoriciron", "steel"]},
+        "skipVariants": {"tool": ["copper", "gold"]},
+        "width": 3,
+        "height": 3,
+        "output": {"type": "block", "code": "game:metalspurgear15-s", "quantity": 3, "attributes": {"metal": "{metal}"}}
+    },
+    {
+        "ingredientPattern": "HCW,GRG,NYN",
+        "recipeGroup": 333,
+        "ingredients": {
+            "Y": {"type": "item", "code": "betterruins:br-schematic-mechanical", "consume": false},
+            "H": {"type": "item", "tags": ["tool-hammer"], "isTool": true, "toolDurabilityCost": 90},
+            "C": {"type": "item", "tags": ["tool-chisel"], "isTool": true, "toolDurabilityCost": 90},
+            "W": {"type": "item", "code": "game:wrench-{tool}", "isTool": true, "toolDurabilityCost": 90},
+            "G": {"type": "item", "code": "game:gearteeth-{metal}", "quantity": 2},
+            "R": {"type": "item", "code": "game:rod-{metal}", "quantity": 8},
+            "N": {"type": "item", "code": "game:metalnailsandstrips-{metal}", "quantity": 8}
+        },
+        "allowedVariants": {"metal": ["iron", "meteoriciron", "steel"]},
+        "skipVariants": {"tool": ["copper", "gold"]},
+        "width": 3,
+        "height": 3,
+        "output": {"type": "block", "code": "game:metalspurgear24-s", "quantity": 3, "attributes": {"metal": "{metal}"}}
+    },
+    {
+        "ingredientPattern": "HCW,GRG,YGN",
+        "recipeGroup": 333,
+        "ingredients": {
+            "Y": {"type": "item", "code": "betterruins:br-schematic-mechanical", "consume": false},
+            "H": {"type": "item", "tags": ["tool-hammer"], "isTool": true, "toolDurabilityCost": 120},
+            "C": {"type": "item", "tags": ["tool-chisel"], "isTool": true, "toolDurabilityCost": 120},
+            "W": {"type": "item", "code": "game:wrench-{tool}", "isTool": true, "toolDurabilityCost": 120},
+            "G": {"type": "item", "code": "game:gearteeth-{metal}", "quantity": 2},
+            "R": {"type": "item", "code": "game:rod-{metal}", "quantity": 12},
+            "N": {"type": "item", "code": "game:metalnailsandstrips-{metal}", "quantity": 24}
+        },
+        "allowedVariants": {"metal": ["iron", "meteoriciron", "steel"]},
+        "skipVariants": {"tool": ["copper", "gold"]},
+        "width": 3,
+        "height": 3,
+        "output": {"type": "block", "code": "game:metalspurgear30-s", "quantity": 3, "attributes": {"metal": "{metal}"}}
+    }
+]
