@@ -77,7 +77,7 @@
 		width: 3,
 		height: 3,
 		allowedVariants: { wood: ["birch", "oak", "maple", "pine", "acacia", "kapok", "baldcypress", "larch", "redwood", "ebony", "walnut", "willow", "purpleheart"] },
-		output: { type: "block", code: "game:angledgears-s", quantity: 2, attributes: { wood: "{wood}" } }
+		output: { type: "block", code: "game:angledgears-s", quantity: 3, attributes: { wood: "{wood}" } }
 	},
 	{
 		ingredientPattern: "HXY,PCP,RSF",
@@ -87,14 +87,14 @@
 			"X": { type: "item", code: "game:saw-*", isTool: true, toolDurabilityCost: 10 },
 			"H": { type: "item", code: "game:hammer-*", isTool: true, toolDurabilityCost: 10 },
 			"C": { type: "item", code: "game:chisel-*", isTool: true, toolDurabilityCost: 10 },
-			"S": { type: "block", code: "game:logsection-placed-redwood-*-ud" , quantity: 2 },
+			"S": { type: "block", code: "game:logsection-placed-redwood-*-ud" , quantity: 1 },
 			"R": { type: "item", code: "game:resin" },
-			"P": { type: "item", code: "game:stick" , quantity: 2 },
+			"P": { type: "item", code: "game:stick" , quantity: 1 },
 			"F": { type: "item", code: "game:fat-rendered" }
 		},
 		width: 3,
 		height: 3,
-		output: { type: "block", code: "game:angledgears-s", quantity: 2, attributes: { wood: "redwood" } }
+		output: { type: "block", code: "game:angledgears-s", quantity: 3, attributes: { wood: "redwood" } }
 	},
 
 
@@ -109,9 +109,9 @@
         "recipeGroup": 333,
 		ingredients: {
             "Y": {type: "Item", code: "betterruins:br-schematic-mechanical", "consume": false },
-			"H": { type: "item", code: "game:hammer-*", isTool: true, toolDurabilityCost: 30 },
-			"C": { type: "item", code: "game:chisel-*", isTool: true, toolDurabilityCost: 30 },
-			"S": { type: "block", code: "game:log-placed-{wood}-ud" , quantity: 3 },
+			"H": { type: "item", code: "game:hammer-*", isTool: true, toolDurabilityCost: 10 },
+			"C": { type: "item", code: "game:chisel-*", isTool: true, toolDurabilityCost: 10 },
+			"S": { type: "block", code: "game:log-placed-{wood}-ud" , quantity: 2 },
 			"F": { type: "item", code: "game:fat-rendered" }
 		},
 		width: 2,
@@ -124,9 +124,9 @@
         "recipeGroup": 333,
 		ingredients: {
             "Y": {type: "Item", code: "betterruins:br-schematic-mechanical", "consume": false },
-			"H": { type: "item", code: "game:hammer-*", isTool: true, toolDurabilityCost: 30 },
-			"C": { type: "item", code: "game:chisel-*", isTool: true, toolDurabilityCost: 30 },
-			"S": { type: "block", code: "game:logsection-placed-redwood-*-ud" , quantity: 3 },
+			"H": { type: "item", code: "game:hammer-*", isTool: true, toolDurabilityCost: 10 },
+			"C": { type: "item", code: "game:chisel-*", isTool: true, toolDurabilityCost: 10 },
+			"S": { type: "block", code: "game:logsection-placed-redwood-*-ud" , quantity: 2 },
 			"F": { type: "item", code: "game:fat-rendered" }
 		},
 		width: 2,
