@@ -8,7 +8,7 @@
         "size": { "width": 12, "height": 4.5, "length": 8 },
         "transform": {
           "origin": { "x": 0.5, "y": 0, "z": 0.5 },
-          "translation": { "x": -0.0155, "y": 0.03, "z": -0.0027 },
+          "translation": { "x": -0.0044, "y": 0.039, "z": -0.0027 },
           "rotation": { "x": 0, "y": 0, "z": 8 },
           "scale": 0.85
         },
