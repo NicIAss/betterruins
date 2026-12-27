@@ -134,6 +134,7 @@
         "structures/126/chance": "WAYSTONES_SPAWN_CHANCE * value",
         "structures/127/chance": "LARGERUINS_SPAWN_CHANCE * value",
         "structures/128/chance": "WAYSTONES_SPAWN_CHANCE * value",
+        "structures/132/chance": "WAYSTONES_SPAWN_CHANCE * value",
         "structures/129/chance": "UNDERGROUNDCASTLE_SPAWN_CHANCE * value",
         "structures/130/chance": "MOUNTAINCASTLE_SPAWN_CHANCE * value",
         "structures/131/chance": "CAVECOMPLEX_SPAWN_CHANCE * value"
@@ -151,7 +152,8 @@
         "villageTypes/8/chance": "COLOREDVILLAGE_SPAWN_CHANCE * value",
         "villageTypes/9/chance": "OGDREDVILLAGE_SPAWN_CHANCE * value",
         "villageTypes/10/chance": "FEMURSNAPPERVILLAGE_SPAWN_CHANCE * value",
-        "villageTypes/11/chance": "VILLAGESTONESROWLYART_SPAWN_CHANCE * value"
+        "villageTypes/11/chance": "VILLAGESTONESROWLYART_SPAWN_CHANCE * value",
+        "villageTypes/13/chance": "FALLOWFIELDSVILLAGE_SPAWN_CHANCE * value"
       },
       "betterruins:patches/others/randomizers/stackrandomizers-ingots.json": {
         "0/value/chance": "LOOT * value",
@@ -988,7 +990,9 @@
         "structures/127/MinSpawnDistance": "LARGERUINS_MIN_SPAWN_DISTANCE",
         "structures/127/minGroupDistance": "LARGERUINS_MIN_DISTANCE",
         "structures/128/MinSpawnDistance": "WAYSTONES_MIN_SPAWN_DISTANCE",
+        "structures/132/MinSpawnDistance": "WAYSTONES_MIN_SPAWN_DISTANCE",
         "structures/128/minGroupDistance": "WAYSTONES_MIN_DISTANCE",
+        "structures/132/minGroupDistance": "WAYSTONES_MIN_DISTANCE",
         "structures/129/MinSpawnDistance": "MEGASTRUCTURES_MIN_SPAWN_DISTANCE",
         "structures/129/minGroupDistance": "MEGASTRUCTURES_MIN_DISTANCE",
         "structures/130/MinSpawnDistance": "MEGASTRUCTURES_MIN_SPAWN_DISTANCE",
@@ -1008,7 +1012,8 @@
         "villageTypes/8/minGroupDistance": "COLOREDVILLAGE_MIN_DISTANCE",
         "villageTypes/9/minGroupDistance": "OGDREDVILLAGE_MIN_DISTANCE",
         "villageTypes/10/minGroupDistance": "FEMURSNAPPERVILLAGE_MIN_DISTANCE",
-        "villageTypes/11/minGroupDistance": "VILLAGESTONESROWLYART_MIN_DISTANCE"
+        "villageTypes/11/minGroupDistance": "VILLAGESTONESROWLYART_MIN_DISTANCE",
+        "villageTypes/13/minGroupDistance": "FALLOWFIELDSVILLAGE_MIN_DISTANCE"
       },
       "betterruins:recipes/grid/copy-schematic/schematiccopy.json": {
         "enabled": "SCHEMATIC_CRAFTING"
@@ -1443,6 +1448,18 @@
           "max": 100.0
         }
       },
+      "FALLOWFIELDSVILLAGE_SPAWN_CHANCE": {
+        "name": "fallowfieldsvillage_spawn_chance",
+        "comment": "betterruins:universal_spawnchance_comment",
+        "ingui": "betterruins:fallowfieldsvillage_spawn_chance",
+        "default": 1.0,
+        "weight": 19.26,
+        "logarithmic": true,
+        "range": {
+          "min": 0.0,
+          "max": 100.0
+        }
+      },
       "LARGERUINS_SPAWN_CHANCE": {
         "name": "largeruins_spawn_chance",
         "comment": "betterruins:universal_spawnchance_comment",
@@ -1701,6 +1718,18 @@
         "ingui": "betterruins:villages_min_distance",
         "default": 1500,
         "weight": 19.252,
+        "logarithmic": true,
+        "range": {
+          "min": 0,
+          "max": 100000
+        }
+      },
+      "FALLOWFIELDSVILLAGE_MIN_DISTANCE": {
+        "name": "fallowfieldsvillage_min_distance",
+        "comment": "betterruins:universal_mindistance_comment",
+        "ingui": "betterruins:villages_min_distance",
+        "default": 1500,
+        "weight": 19.262,
         "logarithmic": true,
         "range": {
           "min": 0,
