@@ -4,7 +4,6 @@
     "B": {
       "type": "item",
       "code": "betterruins:br-schematic-*",
-      "name": "type",
       "quantity": 1,
       "consume": true
     },

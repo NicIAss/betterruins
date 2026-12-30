@@ -3033,163 +3033,64 @@
 			"handbook": { "exclude": true },
 			"stacks": [
 				{
-				  "type": "item",
-				  "code": "pounder-oak",
-				  "chance": 10
+				  "type": "block",
+				  "code": "woodenaxle-ud",
+				  "attributes": {"wood": "oak"},
+				  "chance": 24
 				},
 				{
-				  "type": "item",
-				  "code": "pulverizertoggle-oak",
-				  "chance": 10
+				  "type": "block",
+				  "code": "angledgears-s",
+				  "attributes": {"wood": "oak"},
+				  "chance": 16
+				},
+				{
+				  "type": "block",
+				  "code": "spurgear12-s",
+				  "attributes": {"wood": "oak"},
+				  "chance": 12
+				},
+				{
+				  "type": "block",
+				  "code": "spurgear-s",
+				  "attributes": {"wood": "oak"},
+				  "chance": 8
 				},
 				{
 				  "type": "item",
 				  "code": "largegearsection-wood",
-				  "chance": 5
-				},
-				{
-				  "type": "item",
-				  "code": "chutesection-copper",
-				  "quantity": {
-					"avg": 3,
-					"var": 2
-				  },
-				  "chance": 10
-				},
-				{
-				  "type": "item",
-				  "code": "fat-rendered",
-				  "quantity": {
-					"avg": 4,
-					"var": 2
-				  },
-				  "chance": 120
-				},
-				{
-				  "type": "item",
-				  "code": "resin",
-				  "quantity": {
-					"avg": 4,
-					"var": 2
-				  },
-				  "chance": 120
-				},
-				{
-				  "type": "item",
-				  "code": "sail",
-				  "quantity": {
-					"avg": 4
-				  },
-				  "chance": 5
+				  "attributes": {"wood": "oak"},
+				  "chance": 8
 				},
 				{
 				  "type": "block",
-				  "code": "woodenaxle-ud",
-				  "quantity": {
-					"avg": 4,
-					"var": 3
-				  },
-				  "chance": 10
+				  "code": "axlearm-wood-north",
+				  "attributes": {"wood": "oak"},
+				  "chance": 8
 				},
 				{
 				  "type": "block",
-				  "code": "brake-north",
-				  "chance": 10
-				},
-				{
-				  "type": "block",
-				  "code": "clutch-north",
-				  "chance": 10
-				},
-				{
-				  "type": "block",
-				  "code": "helvehammerbase-north",
-				  "chance": 10
-				},
-				{
-				  "type": "block",
-				  "code": "largegear3-u",
-				  "chance": 5
-				},
-				{
-				  "type": "block",
-				  "code": "pulverizerframe-north",
-				  "chance": 10
+				  "code": "brakeframe-north",
+				  "attributes": {"wood": "oak"},
+				  "chance": 6
 				},
 				{
 				  "type": "block",
 				  "code": "woodentoggle-ns",
-				  "chance": 10
+				  "attributes": {"wood": "oak"},
+				  "chance": 6
 				},
 				{
-				  "type": "block",
-				  "code": "transmission-ns",
-				  "chance": 10
+				  "type": "item",
+				  "code": "pounder",
+				  "attributes": {"wood": "oak"},
+				  "chance": 6
 				},
 				{
-				  "type": "block",
-				  "code": "windmillrotor-wood-north",
-				  "chance": 10
-				},
-				{
-				  "type": "block",
-				  "code": "quern-granite",
-				  "chance": 10
-				},
-				{
-				  "type": "block",
-				  "code": "quern-andesite",
-				  "chance": 10
-				},
-				{
-				  "type": "block",
-				  "code": "quern-basalt",
-				  "chance": 10
-				},
-				{
-				  "type": "block",
-				  "code": "quern-peridotite",
-				  "chance": 10
-				},
-				{
-				  "type": "block",
-				  "code": "archimedesscrew-straight",
-				  "chance": 5
-				},
-				{
-				  "type": "block",
-				  "code": "archimedesscrew-ported-north",
-				  "chance": 5
-				},
-				{
-				  "type": "block",
-				  "code": "chute-cross-ground",
-				  "chance": 10
-				},
-				{
-				  "type": "block",
-				  "code": "chute-straight-ns",
-				  "chance": 10
-				},
-				{
-				  "type": "block",
-				  "code": "chute-t-ns",
-				  "chance": 10
-				},
-				{
-				  "type": "block",
-				  "code": "chute-elbow-down-east",
-				  "chance": 10
-				},
-				{
-				  "type": "block",
-				  "code": "chute-3way-down-east",
-				  "chance": 10
-				},
-				{
-				  "type": "block",
-				  "code": "hopper",
-				  "chance": 10
+				  "type": "item",
+				  "code": "sail-small",
+				  "attributes": {"wood": "oak"},
+				  "chance": 6
 				}
 			  ]
 		},
