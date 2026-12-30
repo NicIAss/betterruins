@@ -14,31 +14,37 @@
 						{
 							"Asset": "betterruins:patches/others/randomizers/stackrandomizers-ingots.json",
 							"Path": "[0..7]/value/chance",
+							"ResultType": "Decimal",
 							"Expression": "Setting * Current"
 						},
 						{
 							"Asset": "betterruins:patches/others/randomizers/stackrandomizers-lantern.json",
 							"Path": "[0..12]/value/chance",
+							"ResultType": "Decimal",
 							"Expression": "Setting * Current"
 						},
 						{
 							"Asset": "betterruins:patches/others/randomizers/stackrandomizers-paintings.json",
 							"Path": "[0..17]/value/chance",
+							"ResultType": "Decimal",
 							"Expression": "Setting * Current"
 						},
 						{
 							"Asset": "betterruins:patches/others/randomizers/stackrandomizers-resource.json",
 							"Path": "[0..20]/value/chance",
+							"ResultType": "Decimal",
 							"Expression": "Setting * Current"
 						},
 						{
 							"Asset": "betterruins:patches/others/randomizers/stackrandomizers-seeds.json",
 							"Path": "[0..18]/value/chance",
+							"ResultType": "Decimal",
 							"Expression": "Setting * Current"
 						},
 						{
 							"Asset": "betterruins:patches/others/randomizers/stackrandomizers-weapon.json",
 							"Path": "[0..7]/value/chance",
+							"ResultType": "Decimal",
 							"Expression": "Setting * Current"
 						},
 						{
@@ -49,14 +55,14 @@
 								"attributesByType/*-clayproducts/stacks/[0..209]/chance",
 								"attributesByType/*-kingclothing/stacks/[0..35]/chance",
 								"attributesByType/*-mask/stacks/[0..26]/chance",
-								"attributesByType/*-mechanical/stacks/[0..3]/chance",
-								"attributesByType/*-mechanical/stacks/[6..27]/chance",
+								"attributesByType/*-mechanical/stacks/[0..9]/chance",
 								"attributesByType/*-rottenkingclothing/stacks/[0..14]/chance",
 								"attributesByType/*-forlornhope-weapons/stacks/[0]/chance",
 								"attributesByType/*-forlornhope-weapons/stacks/[2..7]/chance",
 								"attributesByType/*-forlornhope-armor/stacks/[0..16]/chance",
 								"attributesByType/*-forlornhope-specials/stacks/[0..1]/chance"
 							],
+							"ResultType": "Decimal",
 							"Expression": "Setting * Current"
 						}
 					]
@@ -78,6 +84,7 @@
 								"attributesByType/*-blrmeteoriciron/stacks/[0]/chance",
 								"attributesByType/*-blrmeteoriciron/stacks/[2..3]/chance"
 							],
+							"ResultType": "Decimal",
 							"Expression": "(100 - Setting) / 3"
 						}
 					]
@@ -98,6 +105,7 @@
 						{
 							"Asset": "betterruins:patches/modconfig/overallspawnchance.json",
 							"Path": "[0]/value",
+							"ResultType": "Decimal",
 							"Expression": "Setting * Current"
 						}
 					]
@@ -112,6 +120,7 @@
 						{
 							"Asset": "betterruins:patches/modconfig/overallspawnchance.json",
 							"Path": "[1]/value",
+							"ResultType": "Decimal",
 							"Expression": "Setting * Current"
 						}
 					]
@@ -125,7 +134,8 @@
 					"Targets": [
 						{
 							"Asset": "betterruins:worldgen/structures.json",
-							"Path": "chanceMultiplier",
+							"Path": "structures/[0..132]/chance",
+							"ResultType": "Decimal",
 							"Expression": "Setting * Current"
 						}
 					]
@@ -139,7 +149,8 @@
 					"Targets": [
 						{
 							"Asset": "betterruins:worldgen/villages.json",
-							"Path": "chanceMultiplier",
+							"Path": "villageTypes/[0..13]/chance",
+							"ResultType": "Decimal",
 							"Expression": "Setting * Current"
 						}
 					]
@@ -198,6 +209,7 @@
 						{
 							"Asset": "betterruins:worldgen/structures.json",
 							"Path": "structures/[0]/chance",
+							"ResultType": "Decimal",
 							"Expression": "Setting * Current"
 						}
 					]
@@ -218,6 +230,7 @@
 						{
 							"Asset": "betterruins:worldgen/structures.json",
 							"Path": "structures/[1]/chance",
+							"ResultType": "Decimal",
 							"Expression": "Setting * Current"
 						}
 					]
@@ -238,6 +251,7 @@
 						{
 							"Asset": "betterruins:worldgen/structures.json",
 							"Path": "structures/[2]/chance",
+							"ResultType": "Decimal",
 							"Expression": "Setting * Current"
 						}
 					]
@@ -258,6 +272,7 @@
 						{
 							"Asset": "betterruins:worldgen/structures.json",
 							"Path": "structures/[3]/chance",
+							"ResultType": "Decimal",
 							"Expression": "Setting * Current"
 						}
 					]
@@ -278,6 +293,7 @@
 						{
 							"Asset": "betterruins:worldgen/structures.json",
 							"Path": "structures/[4]/chance",
+							"ResultType": "Decimal",
 							"Expression": "Setting * Current"
 						}
 					]
@@ -298,6 +314,7 @@
 						{
 							"Asset": "betterruins:worldgen/structures.json",
 							"Path": "structures/[5]/chance",
+							"ResultType": "Decimal",
 							"Expression": "Setting * Current"
 						}
 					]
@@ -318,6 +335,7 @@
 						{
 							"Asset": "betterruins:worldgen/structures.json",
 							"Path": "structures/[6..9]/chance",
+							"ResultType": "Decimal",
 							"Expression": "Setting * Current"
 						}
 					]
@@ -338,6 +356,7 @@
 						{
 							"Asset": "betterruins:worldgen/structures.json",
 							"Path": "structures/[10]/chance",
+							"ResultType": "Decimal",
 							"Expression": "Setting * Current"
 						}
 					]
@@ -358,6 +377,7 @@
 						{
 							"Asset": "betterruins:worldgen/structures.json",
 							"Path": "structures/[11]/chance",
+							"ResultType": "Decimal",
 							"Expression": "Setting * Current"
 						}
 					]
@@ -378,6 +398,7 @@
 						{
 							"Asset": "betterruins:worldgen/structures.json",
 							"Path": "structures/[12]/chance",
+							"ResultType": "Decimal",
 							"Expression": "Setting * Current"
 						}
 					]
@@ -398,6 +419,7 @@
 						{
 							"Asset": "betterruins:worldgen/structures.json",
 							"Path": "structures/[13]/chance",
+							"ResultType": "Decimal",
 							"Expression": "Setting * Current"
 						}
 					]
@@ -418,6 +440,7 @@
 						{
 							"Asset": "betterruins:worldgen/structures.json",
 							"Path": "structures/[14]/chance",
+							"ResultType": "Decimal",
 							"Expression": "Setting * Current"
 						}
 					]
@@ -438,6 +461,7 @@
 						{
 							"Asset": "betterruins:worldgen/structures.json",
 							"Path": "structures/[15]/chance",
+							"ResultType": "Decimal",
 							"Expression": "Setting * Current"
 						}
 					]
@@ -458,6 +482,7 @@
 						{
 							"Asset": "betterruins:worldgen/structures.json",
 							"Path": "structures/[16]/chance",
+							"ResultType": "Decimal",
 							"Expression": "Setting * Current"
 						}
 					]
@@ -478,6 +503,7 @@
 						{
 							"Asset": "betterruins:worldgen/structures.json",
 							"Path": "structures/[17]/chance",
+							"ResultType": "Decimal",
 							"Expression": "Setting * Current"
 						}
 					]
@@ -498,6 +524,7 @@
 						{
 							"Asset": "betterruins:worldgen/structures.json",
 							"Path": "structures/[18]/chance",
+							"ResultType": "Decimal",
 							"Expression": "Setting * Current"
 						}
 					]
@@ -518,6 +545,7 @@
 						{
 							"Asset": "betterruins:worldgen/structures.json",
 							"Path": "structures/[19]/chance",
+							"ResultType": "Decimal",
 							"Expression": "Setting * Current"
 						}
 					]
@@ -538,6 +566,7 @@
 						{
 							"Asset": "betterruins:worldgen/structures.json",
 							"Path": "structures/[20]/chance",
+							"ResultType": "Decimal",
 							"Expression": "Setting * Current"
 						}
 					]
@@ -558,6 +587,7 @@
 						{
 							"Asset": "betterruins:worldgen/structures.json",
 							"Path": "structures/[129]/chance",
+							"ResultType": "Decimal",
 							"Expression": "Setting * Current"
 						}
 					]
@@ -578,6 +608,7 @@
 						{
 							"Asset": "betterruins:worldgen/structures.json",
 							"Path": "structures/[130]/chance",
+							"ResultType": "Decimal",
 							"Expression": "Setting * Current"
 						}
 					]
@@ -598,6 +629,7 @@
 						{
 							"Asset": "betterruins:worldgen/structures.json",
 							"Path": "structures/[131]/chance",
+							"ResultType": "Decimal",
 							"Expression": "Setting * Current"
 						}
 					]
@@ -618,6 +650,7 @@
 						{
 							"Asset": "betterruins:worldgen/structures.json",
 							"Path": "structures/[22..24]/chance",
+							"ResultType": "Decimal",
 							"Expression": "Setting * Current"
 						}
 					]
@@ -664,6 +697,7 @@
 						{
 							"Asset": "betterruins:worldgen/villages.json",
 							"Path": "villageTypes/[0]/chance",
+							"ResultType": "Decimal",
 							"Expression": "Setting * Current"
 						}
 					]
@@ -691,6 +725,7 @@
 						{
 							"Asset": "betterruins:worldgen/villages.json",
 							"Path": "villageTypes/[1]/chance",
+							"ResultType": "Decimal",
 							"Expression": "Setting * Current"
 						}
 					]
@@ -718,6 +753,7 @@
 						{
 							"Asset": "betterruins:worldgen/villages.json",
 							"Path": "villageTypes/[2]/chance",
+							"ResultType": "Decimal",
 							"Expression": "Setting * Current"
 						}
 					]
@@ -745,6 +781,7 @@
 						{
 							"Asset": "betterruins:worldgen/villages.json",
 							"Path": "villageTypes/[3]/chance",
+							"ResultType": "Decimal",
 							"Expression": "Setting * Current"
 						}
 					]
@@ -772,6 +809,7 @@
 						{
 							"Asset": "betterruins:worldgen/villages.json",
 							"Path": "villageTypes/[4..8]/chance",
+							"ResultType": "Decimal",
 							"Expression": "Setting * Current"
 						}
 					]
@@ -799,6 +837,7 @@
 						{
 							"Asset": "betterruins:worldgen/villages.json",
 							"Path": "villageTypes/[9]/chance",
+							"ResultType": "Decimal",
 							"Expression": "Setting * Current"
 						}
 					]
@@ -826,6 +865,7 @@
 						{
 							"Asset": "betterruins:worldgen/villages.json",
 							"Path": "villageTypes/[10]/chance",
+							"ResultType": "Decimal",
 							"Expression": "Setting * Current"
 						}
 					]
@@ -853,6 +893,7 @@
 						{
 							"Asset": "betterruins:worldgen/villages.json",
 							"Path": "villageTypes/[11]/chance",
+							"ResultType": "Decimal",
 							"Expression": "Setting * Current"
 						}
 					]
@@ -880,6 +921,7 @@
 						{
 							"Asset": "betterruins:worldgen/villages.json",
 							"Path": "villageTypes/[13]/chance",
+							"ResultType": "Decimal",
 							"Expression": "Setting * Current"
 						}
 					]
@@ -918,6 +960,7 @@
 								"structures/[123]/chance",
 								"structures/[127]/chance"
 							],
+							"ResultType": "Decimal",
 							"Expression": "Setting * Current"
 						}
 					]
@@ -974,6 +1017,7 @@
 						{
 							"Asset": "betterruins:worldgen/structures.json",
 							"Path": "structures/[21]/chance",
+							"ResultType": "Decimal",
 							"Expression": "Setting * Current"
 						}
 					]
@@ -1007,6 +1051,7 @@
 						{
 							"Asset": "betterruins:worldgen/structures.json",
 							"Path": "structures/[31..44]/chance",
+							"ResultType": "Decimal",
 							"Expression": "Setting * Current"
 						}
 					]
@@ -1053,6 +1098,7 @@
 						{
 							"Asset": "betterruins:worldgen/structures.json",
 							"Path": "structures/[26..30]/chance",
+							"ResultType": "Decimal",
 							"Expression": "Setting * Current"
 						}
 					]
@@ -1091,6 +1137,7 @@
 								"structures/[128]/chance",
 								"structures/[132]/chance"
 							],
+							"ResultType": "Decimal",
 							"Expression": "Setting * Current"
 						}
 					]
@@ -1147,6 +1194,7 @@
 						{
 							"Asset": "betterruins:worldgen/structures.json",
 							"Path": "structures/[111]/chance",
+							"ResultType": "Decimal",
 							"Expression": "Setting * Current"
 						}
 					]
@@ -1193,6 +1241,7 @@
 						{
 							"Asset": "betterruins:worldgen/structures.json",
 							"Path": "structures/[90..103]/chance",
+							"ResultType": "Decimal",
 							"Expression": "Setting * Current"
 						}
 					]
@@ -1213,6 +1262,7 @@
 						{
 							"Asset": "betterruins:worldgen/structures.json",
 							"Path": "structures/[104..110]/chance",
+							"ResultType": "Decimal",
 							"Expression": "Setting * Current"
 						}
 					]
